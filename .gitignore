@@ -1,0 +1,6 @@
+/data
+/.venv/
+/__pycache__/
+/submission*.csv
+/evaluation*.csv
+/hw3_Mikhnovich.zip
